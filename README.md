@@ -5,7 +5,7 @@ Este repositorio contiene la implementación de los ejercicios propuestos para e
 ## Integrantes
 
 - **Balarezo Delgado, Fabricio**
-- **[SEGUNDO INTEGRANTE]**
+- **Cari Quispe, Juan Manuel**
 
 ---
 
