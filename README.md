@@ -30,14 +30,14 @@ El principal problema es que introduce un **estado global** que persiste durante
 
 ### 2. ¿Cuándo no es recomendable usar Singleton?
 No se debe utilizar cuando:
-- La "unicidad" del objeto no es absoluta (ej. si en el futuro podrías necesitar una segunda conexión a base de datos).
-- Se utiliza únicamente para evitar pasar parámetros entre funciones (actuando como una variable global "glorificada").
+- La "unicidad" del objeto no es absoluta si en el futuro podrías necesitar una segunda conexión a base de datos.
+- Se utiliza únicamente para evitar pasar parámetros entre funciones actuando como una variable global.
 - Se requiere **herencia** o polimorfismo, ya que los constructores privados y los métodos estáticos dificultan la extensión de la clase.
 
 ### 3. ¿Cómo se diferencia de una clase estática?
 Un Singleton es un **objeto** real que reside en memoria (Heap), mientras que una clase estática es solo un contenedor de funciones.
 - **Flexibilidad:** El Singleton puede implementar **interfaces**, heredar de otras clases y pasarse como parámetro a métodos.
-- **Control del Ciclo de Vida:** El Singleton permite **inicialización perezosa** (se crea solo cuando se necesita) y control sobre su destrucción, a diferencia de las clases estáticas que se inicializan automáticamente al inicio del programa.
+- **Control del Ciclo de Vida:** El Singleton permite **inicialización perezosa** se crea solo cuando se necesita y control sobre su destrucción, a diferencia de las clases estáticas que se inicializan automáticamente al inicio del programa.
 
 ---
 
