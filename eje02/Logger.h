@@ -1,7 +1,9 @@
 #pragma once
+
 #include <iomanip>
 #include <string>
 #include <ctime>
+#include <fstream>
 
 class Logger
 {
@@ -22,5 +24,4 @@ public:
     Logger &operator=(const Logger &) = delete;
 
     void log(const std::string &mensaje);
-
 };
